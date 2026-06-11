@@ -1,0 +1,37 @@
+🔍 Batch AcoustID v2
+📋 Scanning filesystem...
+   Filesystem: 75,967
+📋 Checking beets DB...
+   In beets DB: 40,236
+   Need fingerprinting: 41,710
+
+🔬 Phase 1: fpcalc (41,710 files, 4 workers)
+   2,000/41,710 ok=1984 err=16 3/s 10m
+   4,000/41,710 ok=3983 err=17 3/s 22m
+   6,000/41,710 ok=5972 err=28 3/s 34m
+   8,000/41,710 ok=7969 err=31 3/s 44m
+   10,000/41,710 ok=9953 err=47 3/s 55m
+   12,000/41,710 ok=11949 err=51 3/s 66m
+   14,000/41,710 ok=13940 err=60 3/s 77m
+   16,000/41,710 ok=15928 err=72 3/s 87m
+   18,000/41,710 ok=17920 err=80 3/s 98m
+   20,000/41,710 ok=19863 err=137 3/s 108m
+   22,000/41,710 ok=21854 err=146 3/s 118m
+   24,000/41,710 ok=23831 err=169 3/s 128m
+   26,000/41,710 ok=25815 err=185 3/s 138m
+   28,000/41,710 ok=27806 err=194 3/s 147m
+   30,000/41,710 ok=29797 err=203 3/s 159m
+   32,000/41,710 ok=31785 err=215 3/s 169m
+   34,000/41,710 ok=33775 err=225 3/s 179m
+   36,000/41,710 ok=35753 err=247 3/s 188m
+   38,000/41,710 ok=37739 err=261 3/s 196m
+   40,000/41,710 ok=39714 err=286 3/s 205m
+   ✅ Phase 1: 41,710 files, 213.2min (ok=41383, err=327)
+
+🔬 Phase 2: AcoustID + MusicBrainz (serial)
+
+   ✅ Phase 2: 1015.3min matched=0 failed=41710
+
+==================================================
+✅ DONE! matched=0 failed=41710
+   Log: /Volumes/T7 Shield-2/Claude Cowork/Music Scan/fingerprint_20260528_010544.log

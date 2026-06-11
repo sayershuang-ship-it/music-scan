@@ -1,0 +1,15 @@
+🔍 Batch AcoustID v2
+📋 Scanning filesystem...
+   Filesystem: 75,975
+📋 Checking beets DB...
+   In beets DB: 40,236
+   Need fingerprinting: 41,558
+⏩ Skipping Phase 1 (--skip-fp)
+
+🔬 Phase 2: AcoustID + MusicBrainz (serial)
+
+   ✅ Phase 2: 1112.2min matched=0 failed=41558
+
+==================================================
+✅ DONE! matched=0 failed=41558
+   Log: /Volumes/T7 Shield-2/Claude Cowork/專利Claims解析工具/fingerprint_20260505_065731.log

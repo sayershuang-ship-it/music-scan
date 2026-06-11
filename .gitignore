@@ -1,0 +1,12 @@
+# macOS metadata
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Large data file (>100MB, exceeds GitHub limit)
+fingerprints.jsonl
+
+# Claude project files
+.claude/
